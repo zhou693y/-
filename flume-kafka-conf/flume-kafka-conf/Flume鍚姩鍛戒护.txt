@@ -1,0 +1,5 @@
+nohup flume-ng agent -f /opt/module/photovoltaic/flume-kafka-conf/ammeter.properties -c /opt/module/apache-flume-1.9.0-bin/conf -n agent -Dflume.root.logger=DEBUG,console > /opt/module/photovoltaic/flume-log/ammeter.log &
+nohup flume-ng agent -f /opt/module/photovoltaic/flume-kafka-conf/combinerBox.properties -c /opt/module/apache-flume-1.9.0-bin/conf -n agent -Dflume.root.logger=DEBUG,console > /opt/module/photovoltaic/flume-log/combinerBox.log &
+nohup flume-ng agent -f /opt/module/photovoltaic/flume-kafka-conf/dcCabinet.properties -c /opt/module/apache-flume-1.9.0-bin/conf -n agent -Dflume.root.logger=DEBUG,console > /opt/module/photovoltaic/flume-log/dcCabinet.log &
+nohup flume-ng agent -f /opt/module/photovoltaic/flume-kafka-conf/inverter.properties -c /opt/module/apache-flume-1.9.0-bin/conf -n agent -Dflume.root.logger=DEBUG,console > /opt/module/photovoltaic/flume-log/inverter.log &
+nohup flume-ng agent -f /opt/module/photovoltaic/flume-kafka-conf/weather.properties -c /opt/module/apache-flume-1.9.0-bin/conf -n agent -Dflume.root.logger=DEBUG,console > /opt/module/photovoltaic/flume-log/weather.log &
